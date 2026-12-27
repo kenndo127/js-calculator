@@ -1,0 +1,1 @@
+document.querySelector("#body").innerHTML = "<h1> I love bum bum </h1>";
